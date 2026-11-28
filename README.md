@@ -3,6 +3,8 @@
 Desarrollador **full stack** con formación en Ingeniería Electrónica y Química (UTN).
 Hago sistemas de gestión a medida para pymes, páginas web y herramientas que resuelven problemas reales.
 
+🌐 **Portafolio:** [victorbenitez012.github.io](https://victorbenitez012.github.io/)
+
 **Trabajo con:** Java (Spring Boot, JPA) · PHP + MySQL · React / TypeScript · C# · Python · JavaScript · C/C++ · IA local (Ollama, Whisper)
 
 ---
@@ -30,4 +32,4 @@ Lo hice 5 veces, cada una mejor que la anterior: C# → Java/Spring → PHP → 
 
 ---
 
-📩 **¿Necesitás un sistema o una página para tu negocio?** Escribime por GitHub.
+📩 **¿Necesitás un sistema o una página para tu negocio?** Escribime desde el [formulario de contacto de mi portafolio](https://victorbenitez012.github.io/).
