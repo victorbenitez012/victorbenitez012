@@ -21,7 +21,6 @@ Lo hice 5 veces, cada una mejor que la anterior: C# → Java/Spring → PHP → 
 | Proyecto | Qué hace | |
 |---|---|---|
 | **Optimizador de placas** | Calcula cuántas placas lleva un mueble y cómo cortarlas. Vista 3D, PDF y DXF. | [Abrir](https://victorbenitez012.github.io/optimizador-placas/) |
-| **Web inmobiliaria** | Sitio para una inmobiliaria que se actualiza solo con sus publicaciones. Trabajo para un cliente. | [Abrir](https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/) |
 | **Juegos de navegador** | Juegos para PC y celular. | [Jugar](https://victorbenitez012.github.io/juegos/) |
 | **Tecleador de Ventana** | Programa de Windows (C#) que graba y repite teclas y clics. | [Descargar](https://github.com/victorbenitez012/TecleadorDeVentana-descarga) |
 
