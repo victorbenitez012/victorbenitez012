@@ -32,3 +32,5 @@ Lo hice 5 veces, cada una mejor que la anterior: C# → Java/Spring → PHP → 
 ---
 
 📩 **¿Necesitás un sistema o una página para tu negocio?** Escribime desde el [formulario de contacto de mi portafolio](https://victorbenitez012.github.io/).
+
+<img src="https://hits.sh/github.com/victorbenitez012.svg" alt="" width="1" height="1">
